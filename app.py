@@ -351,12 +351,10 @@ with st.sidebar:
     st.markdown("**Municipal Knowledge Assistant**")
     st.markdown("---")
 
-    # Try to get API key from Streamlit secrets (cloud deployment)
-    default_key = GROQ_API_KEY
-    try:
+    # Get API key: check environment variable, then Streamlit secrets, then hardcoded
+    default_key = GROQ_API_KEY or os.environ.get("GROQ_API_KEY", "")
+    if not default_key and hasattr(st, "secrets") and "GROQ_API_KEY" in st.secrets:
         default_key = st.secrets["GROQ_API_KEY"]
-    except Exception:
-        pass
 
     api_key = st.text_input(
         "API Key",
