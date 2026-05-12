@@ -1,0 +1,200 @@
+CITY OF METROPOLIS — PERMITS AND PUBLIC WORKS POLICY DOCUMENT
+Effective Date: January 1, 2025
+Department: Planning, Permits, and Public Works
+Document Version: 3.8
+Classification: Public Document — Available to All Residents and Staff
+
+============================================================
+SECTION 1: BUILDING PERMIT APPLICATION PROCESS
+============================================================
+
+1.1 When a Building Permit is Required
+A building permit is required for:
+- New construction of any structure
+- Additions or expansions to existing structures
+- Structural modifications (load-bearing walls, foundations)
+- Electrical work exceeding minor repairs
+- Plumbing work involving new lines or major modifications
+- Roofing replacement or major repairs
+- Fence installation over 6 feet in height
+- Demolition of any structure
+- Installation of solar panels or EV charging stations
+
+1.2 Permit Exemptions
+The following activities do NOT require a building permit:
+- Painting and cosmetic interior improvements
+- Fence installation under 6 feet
+- Minor plumbing repairs (faucet replacement, toilet repair)
+- Landscaping that does not affect drainage
+- Replacement of existing appliances
+- Window replacements that do not alter the opening size
+
+1.3 How to Apply for a Building Permit
+Step 1: Visit the Permits Office at City Hall, 2nd Floor, Room 215 or apply online at https://permits.cityofmetropolis.gov
+Step 2: Complete the Building Permit Application Form (Form BP-100)
+Step 3: Submit required documents:
+  - Site plan showing property boundaries and proposed work
+  - Architectural drawings or construction plans
+  - Engineering reports (if structural work is involved)
+  - Proof of property ownership
+  - Contractor license and insurance documentation
+Step 4: Pay the application fee:
+  - Residential projects: $75 base fee + $0.25 per square foot
+  - Commercial projects: $200 base fee + $0.50 per square foot
+  - Demolition permits: $150 flat fee
+Step 5: Application review period:
+  - Simple residential permits: 5-7 business days
+  - Complex residential permits: 10-15 business days
+  - Commercial permits: 15-30 business days
+Step 6: If approved, permit is valid for 12 months from issue date
+Step 7: Schedule required inspections through the Permits Office
+
+1.4 Inspections
+Required inspections for most building permits:
+- Foundation inspection (before concrete pour)
+- Framing inspection (before covering walls)
+- Electrical rough-in inspection
+- Plumbing rough-in inspection
+- Final inspection (before occupancy)
+Schedule inspections at least 48 hours in advance by calling (555) 234-5678
+
+============================================================
+SECTION 2: STREET AND POTHOLE REPAIR REQUESTS
+============================================================
+
+2.1 How to Report a Pothole
+Residents and city staff can report potholes and street damage through multiple channels:
+- Online: Submit a request at https://311.cityofmetropolis.gov
+- Phone: Call 311 or (555) 311-0000
+- Mobile App: Download the CityConnect311 app
+- In Person: Visit any city community service center
+
+2.2 Information Needed for a Report
+When submitting a pothole or street repair request, please provide:
+- Street address or nearest intersection
+- Lane affected (driving lane, parking lane, bike lane)
+- Approximate size of the pothole (small, medium, large)
+- Whether it poses an immediate safety hazard
+- Photo if possible (can be uploaded via app or online form)
+
+2.3 Response Times
+The Public Works Department follows these response timelines:
+- Emergency hazards (sinkhole, road collapse): Response within 4 hours
+- Large potholes in major roads: Repair within 3 business days
+- Medium potholes: Repair within 7 business days
+- Small potholes and cosmetic issues: Repair within 14 business days
+- Scheduled resurfacing projects: Added to quarterly schedule
+
+2.4 Street Maintenance Schedule
+The city maintains a rolling 5-year street maintenance plan:
+- Priority 1 streets (arterials, emergency routes): Inspected monthly
+- Priority 2 streets (collectors, school zones): Inspected quarterly
+- Priority 3 streets (residential): Inspected semi-annually
+- Full resurfacing cycle: Every 15-20 years depending on condition
+
+============================================================
+SECTION 3: BUSINESS LICENSE REQUIREMENTS
+============================================================
+
+3.1 Who Needs a Business License
+Any person or entity conducting business within city limits must obtain a City of Metropolis Business License. This includes:
+- Brick-and-mortar businesses
+- Home-based businesses
+- Mobile vendors and food trucks
+- Contractors performing work in the city
+- Temporary or seasonal businesses
+- Online businesses with a physical presence in the city
+
+3.2 Types of Business Licenses
+- General Business License: $100/year for businesses with revenue under $500,000
+- Standard Business License: $250/year for businesses with revenue $500,000-$2,000,000
+- Enterprise Business License: $500/year for businesses with revenue over $2,000,000
+- Home-Based Business License: $50/year
+- Temporary Business License: $25 for up to 30 days
+- Food Service License: $200/year (additional health department inspection required)
+
+3.3 How to Apply for a Business License
+Step 1: Determine your business license type based on the categories above
+Step 2: Complete the Business License Application (Form BL-200) available at https://business.cityofmetropolis.gov
+Step 3: Submit required documentation:
+  - State business registration or articles of incorporation
+  - Federal EIN (Employer Identification Number)
+  - State sales tax permit (if applicable)
+  - Proof of commercial liability insurance
+  - Zoning compliance verification
+  - Fire department inspection certificate (for commercial locations)
+Step 4: Pay the applicable license fee
+Step 5: Processing time: 7-10 business days
+Step 6: License must be renewed annually by January 31
+Step 7: Display the license prominently at your place of business
+
+3.4 Zoning Compliance
+Before applying for a business license, verify your location is properly zoned:
+- Commercial zones (C-1, C-2, C-3): Most business types permitted
+- Mixed-use zones (MU-1, MU-2): Retail and office use permitted
+- Industrial zones (I-1, I-2): Manufacturing and warehousing
+- Residential zones: Home-based businesses only with restrictions
+- Contact the Zoning Office at (555) 345-6789 for verification
+
+============================================================
+SECTION 4: PUBLIC SERVICE TIMELINES AND STANDARDS
+============================================================
+
+4.1 Service Request Response Times
+The City of Metropolis commits to the following service timelines:
+
+General Inquiries:
+- Phone: Average wait time under 3 minutes
+- Email: Response within 2 business days
+- Walk-in: Served within 15 minutes during business hours
+- Online 311: Acknowledgment within 1 business day
+
+Permit Services:
+- Simple permits: 5-7 business days
+- Complex permits: 15-30 business days
+- Permit renewals: 3 business days
+- Inspection scheduling: Within 48 hours of request
+
+Public Works:
+- Emergency road repair: 4 hours
+- Pothole repair: 3-14 business days based on severity
+- Streetlight outage: 5 business days
+- Sidewalk repair: 30 business days
+- Traffic signal issues: 24 hours
+
+Utility Services:
+- New water service connection: 10 business days
+- Water main break: Emergency response within 2 hours
+- Meter reading disputes: Resolved within 5 business days
+- Service disconnection notice: 15 days advance written notice
+
+4.2 City Hall Hours of Operation
+- Monday through Friday: 8:00 AM to 5:00 PM
+- Saturday: 9:00 AM to 12:00 PM (limited services)
+- Sunday: Closed
+- Holidays: Closed (see city holiday calendar)
+- Online services available 24/7
+
+4.3 Customer Service Standards
+All city employees interacting with the public must:
+- Greet visitors within 30 seconds of arrival
+- Identify themselves by name and department
+- Provide clear and accurate information
+- Offer alternative solutions when a request cannot be fulfilled
+- Follow up on pending requests within committed timelines
+- Treat all residents with dignity and respect regardless of circumstances
+
+4.4 Feedback and Complaints
+To provide feedback or file a complaint about city services:
+- Online: https://feedback.cityofmetropolis.gov
+- Phone: (555) 456-7890 (Customer Service Manager)
+- Mail: City Manager's Office, 100 Main Street, Metropolis, ST 12345
+- All complaints receive a response within 5 business days
+- Escalated complaints are reviewed by the City Manager's Office
+
+============================================================
+END OF PERMITS AND PUBLIC WORKS POLICY DOCUMENT
+Document Owner: Director of Planning, Permits, and Public Works
+Last Reviewed: October 31, 2024
+Next Review: April 30, 2025
+============================================================

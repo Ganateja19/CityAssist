@@ -1,0 +1,163 @@
+CITY OF METROPOLIS — HUMAN RESOURCES POLICY DOCUMENT
+Effective Date: January 1, 2025
+Department: Human Resources
+Document Version: 6.1
+Classification: Internal Use — All City Staff
+
+============================================================
+SECTION 1: LEAVE REQUEST PROCESS
+============================================================
+
+1.1 Types of Leave
+The City of Metropolis provides the following leave categories:
+- Annual Leave (Vacation): Earned based on years of service
+- Sick Leave: 12 days per year, accrued monthly
+- Personal Leave: 3 days per year
+- Bereavement Leave: Up to 5 days for immediate family
+- Jury Duty Leave: As required with court documentation
+- Military Leave: As governed by federal and state law
+- FMLA Leave: Up to 12 weeks unpaid for qualifying events
+
+1.2 Annual Leave Accrual Schedule
+- Years 1-3: 10 days per year (3.08 hours per pay period)
+- Years 4-7: 15 days per year (4.62 hours per pay period)
+- Years 8-14: 20 days per year (6.15 hours per pay period)
+- Years 15+: 25 days per year (7.69 hours per pay period)
+- Maximum carryover: 40 hours into the next fiscal year
+
+1.3 How to Submit a Leave Request
+Step 1: Log in to the HR Self-Service Portal at https://hr.cityofmetropolis.gov
+Step 2: Navigate to "Time and Leave" section
+Step 3: Select "New Leave Request"
+Step 4: Choose leave type, enter dates, and provide reason
+Step 5: Submit for supervisor approval
+Step 6: Supervisor must approve or deny within 3 business days
+Step 7: You will receive email confirmation of the decision
+
+1.4 Leave Approval Guidelines
+- Requests for 1-3 days require direct supervisor approval only
+- Requests for 4-10 days require supervisor and department head approval
+- Requests exceeding 10 days require HR department review
+- Leave during blackout periods (fiscal year-end, major city events) may be restricted
+
+============================================================
+SECTION 2: ONBOARDING STEPS FOR NEW STAFF
+============================================================
+
+2.1 Pre-Employment Requirements
+Before your first day, new employees must complete:
+- Background check clearance
+- Drug screening (for safety-sensitive positions)
+- I-9 Employment Eligibility Verification
+- Tax withholding forms (W-4, state forms)
+- Direct deposit enrollment
+- Emergency contact information
+
+2.2 First Day Orientation
+All new employees attend a full-day orientation on their first day:
+- 8:00 AM — Check in at HR Office, City Hall Room 201
+- 8:30 AM — Welcome presentation by HR Director
+- 9:00 AM — City government overview and organizational structure
+- 10:00 AM — Benefits enrollment session
+- 11:00 AM — IT account setup and security training
+- 12:00 PM — Lunch (provided)
+- 1:00 PM — Department-specific orientation with supervisor
+- 2:00 PM — Workspace setup and introductions
+- 3:00 PM — Review of city policies and code of conduct
+- 4:00 PM — Q&A session and first-week planning
+
+2.3 First 90 Days
+New employees are on a 90-day probationary period during which:
+- Weekly check-ins with supervisor are required
+- A 30-day informal performance check is conducted
+- A formal 90-day performance evaluation determines continued employment
+- Training requirements specific to the role must be completed
+- Access to all required systems must be established within the first week
+
+2.4 Required Training (First 30 Days)
+- Workplace Harassment Prevention (2 hours)
+- Cybersecurity Awareness (1 hour)
+- Ethics and Conflict of Interest (1 hour)
+- Safety and Emergency Procedures (1 hour)
+- Department-specific compliance training (varies)
+
+============================================================
+SECTION 3: PERFORMANCE REVIEW SCHEDULE
+============================================================
+
+3.1 Annual Review Cycle
+The City of Metropolis uses a fiscal year performance review cycle:
+- July 1 — Performance year begins
+- January 15 — Mid-year check-in (informal, documented)
+- June 1 — Self-assessment due from employee
+- June 15 — Manager assessment due
+- June 30 — Performance review meeting with employee
+- July 15 — Final ratings submitted to HR
+
+3.2 Rating Scale
+Employees are rated on a 5-point scale:
+- 5 — Exceptional: Consistently exceeds all expectations
+- 4 — Exceeds Expectations: Frequently exceeds expectations
+- 3 — Meets Expectations: Consistently meets all expectations
+- 2 — Needs Improvement: Partially meets expectations
+- 1 — Unsatisfactory: Does not meet expectations
+
+3.3 Performance Improvement Plans (PIP)
+Employees rated 2 or below may be placed on a Performance Improvement Plan:
+- PIP duration: 60-90 days
+- Specific measurable goals are defined
+- Weekly progress meetings with supervisor
+- Failure to improve may result in demotion or termination
+- HR must approve all PIPs before implementation
+
+3.4 Merit Increases
+- Rating of 5: Eligible for up to 5% merit increase
+- Rating of 4: Eligible for up to 3% merit increase
+- Rating of 3: Eligible for up to 2% merit increase
+- Rating of 2 or below: Not eligible for merit increase
+
+============================================================
+SECTION 4: BENEFITS ENROLLMENT
+============================================================
+
+4.1 Enrollment Periods
+- New Hire Enrollment: Within 30 days of start date
+- Open Enrollment: November 1-30 each year
+- Qualifying Life Event: Within 30 days of the event
+
+4.2 Available Benefits
+Health Insurance:
+- PPO Plan: $150/month employee only, $400/month family
+- HMO Plan: $100/month employee only, $300/month family
+- High Deductible Health Plan (HDHP): $75/month employee only, $200/month family with HSA contribution
+
+Dental Insurance:
+- Basic Plan: $25/month, covers preventive care at 100%
+- Premium Plan: $50/month, covers preventive at 100%, major at 80%
+
+Vision Insurance:
+- Standard Plan: $10/month, annual eye exam plus $150 frame allowance
+
+Retirement:
+- City Pension Plan: Mandatory 7% employee contribution, 14% city match
+- Deferred Compensation (457b): Optional, up to IRS limits
+- Vesting: Full vesting after 5 years of service
+
+Life Insurance:
+- Basic Life: 1x annual salary provided at no cost
+- Supplemental Life: Available at group rates up to 5x salary
+
+4.3 How to Enroll
+Step 1: Log in to the Benefits Portal at https://benefits.cityofmetropolis.gov
+Step 2: Review plan options and compare costs
+Step 3: Select your coverage levels for each benefit category
+Step 4: Add dependents if applicable (documentation required)
+Step 5: Confirm selections and submit
+Step 6: Print confirmation for your records
+
+============================================================
+END OF HR POLICY DOCUMENT
+Document Owner: Chief Human Resources Officer
+Last Reviewed: November 30, 2024
+Next Review: May 30, 2025
+============================================================

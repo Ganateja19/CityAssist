@@ -1,0 +1,8 @@
+# CityAssist
+__pycache__/
+*.pyc
+.cache/
+.streamlit/secrets.toml
+.env
+*.faiss
+*.npy

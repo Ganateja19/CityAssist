@@ -1,0 +1,120 @@
+CITY OF METROPOLIS — INFORMATION TECHNOLOGY POLICY DOCUMENT
+Effective Date: January 1, 2025
+Department: Information Technology Services
+Document Version: 4.2
+Classification: Internal Use — All City Staff
+
+============================================================
+SECTION 1: SOFTWARE REQUEST PROCESS
+============================================================
+
+1.1 Overview
+All software requests must be submitted through the official IT Helpdesk Portal. No software may be installed on city-owned devices without prior authorization from the IT department.
+
+1.2 How to Request New Software
+To request new software, follow these steps:
+Step 1: Log in to the IT Helpdesk Portal at https://helpdesk.cityofmetropolis.gov
+Step 2: Select "New Software Request" from the service catalog
+Step 3: Fill in the software name, vendor, business justification, and estimated cost
+Step 4: Obtain written approval from your direct manager
+Step 5: Submit the request for IT Security review
+Step 6: IT will evaluate compatibility, licensing, and security within 5 business days
+Step 7: If approved, IT will schedule installation within 3 business days
+
+1.3 Software Licensing
+All software must be properly licensed. The IT department maintains a central license registry. Unauthorized or pirated software is strictly prohibited and may result in disciplinary action.
+
+1.4 Software Categories
+- Category A (Pre-Approved): Microsoft Office, Adobe Acrobat Reader, Google Chrome, Zoom — these can be installed upon request without security review
+- Category B (Standard Review): Requires standard 5-day security review
+- Category C (Extended Review): Software that accesses sensitive data requires extended 15-day review and CISO approval
+
+============================================================
+SECTION 2: PASSWORD REQUIREMENTS AND POLICY
+============================================================
+
+2.1 Password Standards
+All city employees must follow these password requirements:
+- Minimum 12 characters in length
+- Must contain at least one uppercase letter, one lowercase letter, one number, and one special character
+- Passwords must be changed every 90 days
+- Previous 12 passwords cannot be reused
+- Accounts are locked after 5 consecutive failed login attempts
+
+2.2 Multi-Factor Authentication (MFA)
+Multi-factor authentication is required for:
+- All remote access connections
+- Access to financial systems
+- Access to human resources systems
+- Access to public safety databases
+- All administrator accounts
+
+2.3 Password Reset Process
+To reset your password:
+Step 1: Visit the Self-Service Password Portal at https://password.cityofmetropolis.gov
+Step 2: Verify your identity using your employee ID and security questions
+Step 3: Create a new password meeting the standards above
+Step 4: If locked out, contact the IT Helpdesk at extension 4357 (HELP)
+
+============================================================
+SECTION 3: REMOTE ACCESS AND VPN RULES
+============================================================
+
+3.1 VPN Access Requirements
+Remote access to city networks is provided through the CityConnect VPN. Requirements:
+- Must have manager approval for remote work
+- Must use a city-issued device or an approved personal device enrolled in MDM
+- Must connect through the CityConnect VPN client before accessing any city resources
+- VPN sessions automatically disconnect after 8 hours of inactivity
+
+3.2 How to Set Up VPN
+Step 1: Submit a Remote Access Request through the IT Helpdesk Portal
+Step 2: Attend the mandatory 30-minute Remote Security Training (online)
+Step 3: IT will configure your device with the CityConnect VPN client
+Step 4: Use your city credentials plus MFA to connect
+
+3.3 Remote Work Security Rules
+- Never use public Wi-Fi without the VPN active
+- Do not download city documents to personal cloud storage
+- Report any suspected security incidents immediately to security@cityofmetropolis.gov
+- Ensure your home workspace is physically secure (no unauthorized access to screens)
+
+============================================================
+SECTION 4: DEVICE USAGE GUIDELINES
+============================================================
+
+4.1 City-Issued Devices
+City-issued laptops, desktops, tablets, and phones are property of the City of Metropolis. Usage guidelines:
+- Devices are for official city business only
+- Limited personal use is permitted during breaks provided it does not violate any city policy
+- All devices must have endpoint protection software active at all times
+- Devices must be returned upon separation from city employment
+
+4.2 Bring Your Own Device (BYOD)
+Personal devices may be used for city work under the following conditions:
+- Device must be enrolled in the city Mobile Device Management (MDM) system
+- City data must be stored in a separate encrypted container
+- IT reserves the right to remotely wipe the city container if the device is lost or stolen
+- BYOD users must sign the Personal Device Agreement form
+
+4.3 Device Loss or Theft
+If a city-issued or BYOD device is lost or stolen:
+Step 1: Report immediately to IT Security at (555) 123-4567
+Step 2: File a report with your department supervisor
+Step 3: IT will remotely lock and wipe the device
+Step 4: A police report may be required for stolen devices
+
+4.4 Acceptable Use
+Prohibited activities on city devices include:
+- Downloading or storing inappropriate content
+- Using city email for personal business communications
+- Installing cryptocurrency mining or gambling software
+- Circumventing security controls or firewalls
+- Sharing login credentials with any other person
+
+============================================================
+END OF IT POLICY DOCUMENT
+Document Owner: Chief Information Officer
+Last Reviewed: December 15, 2024
+Next Review: June 15, 2025
+============================================================
