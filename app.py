@@ -351,10 +351,15 @@ with st.sidebar:
     st.markdown("**Municipal Knowledge Assistant**")
     st.markdown("---")
 
-    # Get API key: check environment variable, then Streamlit secrets, then hardcoded
+    # Get API key: environment variable first, then secrets file if it exists
     default_key = GROQ_API_KEY or os.environ.get("GROQ_API_KEY", "")
-    if not default_key and hasattr(st, "secrets") and "GROQ_API_KEY" in st.secrets:
-        default_key = st.secrets["GROQ_API_KEY"]
+    if not default_key:
+        secrets_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".streamlit", "secrets.toml")
+        if os.path.exists(secrets_path):
+            try:
+                default_key = st.secrets["GROQ_API_KEY"]
+            except Exception:
+                pass
 
     api_key = st.text_input(
         "API Key",
